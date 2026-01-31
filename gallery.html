@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liberation War</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css">
+
+    <style>
+      .navbar .nav-link.active {
+    color: #004a37 !important;
+    font-weight: 600;
+}
+        .card-img-wrap {
+            position: relative;
+            overflow: hidden;
+            height: 240px;
+        }
+
+        .card-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .card-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.35);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            opacity: 0;
+            transition: 0.3s;
+        }
+
+        .card-img-wrap:hover .card-overlay {
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+             <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand lwa-brand" href="index.html">
+                <span class="lwa-brand-red">Liberation War</span>
+                <span class="lwa-brand-green">Archive</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="document.html">Document</a></li>
+                    <li class="nav-item"><a class="nav-link" href="interview.html">Interviews</a></li>
+                    <li class="nav-item"><a class="nav-link active green" href="gallery.html">Photographs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- GALLERY -->
+    <div class="container my-5">
+
+        <ul class="nav nav-pills justify-content-center mb-4">
+            <li class="nav-item">
+                <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#all">All</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#event">Event</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#location">Location</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#theme">Theme</button>
+            </li>
+        </ul>
+
+        <div class="tab-content">
+
+            <!-- ALL TAB -->
+            <div class="tab-pane fade show active" id="all">
+                <div class="row g-4">
+
+                    <!-- 1 -->
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-img-wrap">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgh-83rPZrqA7qwRHL-r0JmzshxVhdsHlyEQ&s">
+                                <div class="card-overlay">
+                                    <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgh-83rPZrqA7qwRHL-r0JmzshxVhdsHlyEQ&s" download class="btn btn-light btn-sm">Download</a>
+                                    <button class="btn btn-success btn-sm view-btn">View</button>
+                                </div>
+                            </div>
+                            <div class="card-body text-center">
+                                <h6>Historic Event</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2 -->
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-img-wrap">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHhBTTGMjCPdT5kTLNYhw2atVBcvZqtLjkQA&s">
+                                <div class="card-overlay">
+                                    <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHhBTTGMjCPdT5kTLNYhw2atVBcvZqtLjkQA&s" download class="btn btn-light btn-sm">Download</a>
+                                    <button class="btn btn-success btn-sm view-btn">View</button>
+                                </div>
+                            </div>
+                            <div class="card-body text-center">
+                                <h6>Movement Event</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3 -->
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-img-wrap">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGhd7fwHsozS9blJHNI7fIgZR1jdqHJPQIug&s">
+                                <div class="card-overlay">
+                                    <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGhd7fwHsozS9blJHNI7fIgZR1jdqHJPQIug&s" download class="btn btn-light btn-sm">Download</a>
+                                    <button class="btn btn-success btn-sm view-btn">View</button>
+                                </div>
+                            </div>
+                            <div class="card-body text-center">
+                                <h6>Freedom Theme</h6>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- 4 -->
+
+
+                        <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-img-wrap">
+                                <img src="https://img.freepik.com/premium-vector/16-december-bd-solider-with-national-flag-hand_835895-3745.jpg">
+                                <div class="card-overlay">
+                                    <a href="#" download class="btn btn-light btn-sm">Download</a>
+                                    <button class="btn btn-success btn-sm view-btn">View</button>
+                                </div>
+                            </div>
+                            <div class="card-body text-center">
+                                <h6>Victory Theme</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5 -->
+
+                     <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-img-wrap">
+                                <img src="https://www.liberationwarmuseumbd.org/public/images/343335.jpg">
+                                <div class="card-overlay">
+                                    <a href="#" download class="btn btn-light btn-sm">Download</a>
+                                    <button class="btn btn-success btn-sm view-btn">View</button>
+                                </div>
+                            </div>
+                            <div class="card-body text-center">
+                                <h6>Historic Location</h6>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- 6 -->
+
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-img-wrap">
+                                <img src="https://tfe-bd.sgp1.cdn.digitaloceanspaces.com/uploads/1671116307.jpg">
+                                <div class="card-overlay">
+                                    <a href="#" download class="btn btn-light btn-sm">Download</a>
+                                    <button class="btn btn-success btn-sm view-btn">View</button>
+                                </div>
+                            </div>
+                            <div class="card-body text-center">
+                                <h6>War Zone</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- EVENT TAB -->
+            <div class="tab-pane fade" id="event">
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-img-wrap">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgh-83rPZrqA7qwRHL-r0JmzshxVhdsHlyEQ&s">
+                                <div class="card-overlay">
+                                    <a href="#" download class="btn btn-light btn-sm">Download</a>
+                                    <button class="btn btn-success btn-sm view-btn">View</button>
+                                </div>
+                            </div>
+                            <div class="card-body text-center">
+                                <h6>Historic Event</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-img-wrap">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHhBTTGMjCPdT5kTLNYhw2atVBcvZqtLjkQA&s">
+                                <div class="card-overlay">
+                                    <a href="#" download class="btn btn-light btn-sm">Download</a>
+                                    <button class="btn btn-success btn-sm view-btn">View</button>
+                                </div>
+                            </div>
+                            <div class="card-body text-center">
+                                <h6>Movement Event</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- LOCATION TAB -->
+            <div class="tab-pane fade" id="location">
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-img-wrap">
+                                <img src="https://www.liberationwarmuseumbd.org/public/images/343335.jpg">
+                                <div class="card-overlay">
+                                    <a href="#" download class="btn btn-light btn-sm">Download</a>
+                                    <button class="btn btn-success btn-sm view-btn">View</button>
+                                </div>
+                            </div>
+                            <div class="card-body text-center">
+                                <h6>Historic Location</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-img-wrap">
+                                <img src="https://tfe-bd.sgp1.cdn.digitaloceanspaces.com/uploads/1671116307.jpg">
+                                <div class="card-overlay">
+                                    <a href="#" download class="btn btn-light btn-sm">Download</a>
+                                    <button class="btn btn-success btn-sm view-btn">View</button>
+                                </div>
+                            </div>
+                            <div class="card-body text-center">
+                                <h6>War Zone</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- THEME TAB -->
+            <div class="tab-pane fade" id="theme">
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-img-wrap">
+                                <img src="https://img.freepik.com/premium-vector/16-december-bd-solider-with-national-flag-hand_835895-3745.jpg">
+                                <div class="card-overlay">
+                                    <a href="#" download class="btn btn-light btn-sm">Download</a>
+                                    <button class="btn btn-success btn-sm view-btn">View</button>
+                                </div>
+                            </div>
+                            <div class="card-body text-center">
+                                <h6>Victory Theme</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-img-wrap">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGhd7fwHsozS9blJHNI7fIgZR1jdqHJPQIug&s">
+                                <div class="card-overlay">
+                                    <a href="#" download class="btn btn-light btn-sm">Download</a>
+                                    <button class="btn btn-success btn-sm view-btn">View</button>
+                                </div>
+                            </div>
+                            <div class="card-body text-center">
+                                <h6>Freedom Theme</h6>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- MODAL -->
+    <div class="modal fade" id="imageModal" tabindex="-1">
+        <div class="modal-dialog modal-fullscreen modal-dialog-centered">
+            <div class="modal-content bg-dark">
+                <div class="modal-body p-0 text-center">
+                    <img id="modalImage" class="img-fluid w-100 h-100 object-fit-contain">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <!-- footer -->
+    
+<footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container">
+        <div class="row">
+
+            <!-- About -->
+            <div class="col-md-4 mb-3">
+                <h5 class="text-uppercase">Contact Us</h5>
+                <p class="small">
+                    We preserve history and share real stories through interviews,
+                    archives, and documentaries.
+                </p>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-md-4 mb-3">
+                <h5 class="text-uppercase">Contact</h5>
+                <p class="small mb-1"> Dhaka, Bangladesh</p>
+                <p class="small mb-1"> +880 1986689041</p>
+                <p class="small"> ibnulsheik8@gmail.com</p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-md-4 mb-3">
+                <h5 class="text-uppercase">Quick Links</h5>
+                <ul class="list-unstyled small">
+                    <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                    <li><a href="interview.html" class="text-white text-decoration-none">Interviews</a></li>
+                    <li><a href="gallery.html" class="text-white text-decoration-none">Gallery</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <hr class="border-secondary">
+
+        <div class="text-center small">
+            © 2026 Liberation war | All Rights Reserved
+        </div>
+    </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document.querySelectorAll('.view-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                const imgSrc = button.closest('.card-img-wrap').querySelector('img').src;
+                document.getElementById('modalImage').src = imgSrc;
+                new bootstrap.Modal(document.getElementById('imageModal')).show();
+            });
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liberation war</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css">
+
+    <style>
+    .navbar .nav-link.active {
+    color: #004a37 !important;
+    font-weight: 600;
+}
+        .hero-section {
+            height: 500px;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: white;
+            background:
+                linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSklMGT7K-tYPA72-1ya9Z3w9f6uqjdbjkWcA&s");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .btn-custom-green {
+            background-color: #28a745;
+            color: white;
+            border: none;
+        }
+        .btn-custom-green:hover {
+            background-color: #1e7e34;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <span class="text-danger fw-bold">Liberation War</span>
+            <span class="text-success fw-bold">Archive</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="document.html">Document</a></li>
+                <li class="nav-item"><a class="nav-link" href="interview.html">Interviews</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Photographs</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<section class="hero-section">
+    <div class="container">
+        <h1 class="fw-bold">Preserving the Legacy of 1971</h1>
+        <p class="lead col-lg-8 mx-auto">
+            An open digital archive dedicated to the history and memories of the
+            Liberation War of Bangladesh. Explore documents, witness testimonies,
+            and see the moments that defined a nation.
+        </p>
+        <a href="#featured" class="btn btn-outline-light btn-lg mt-3">
+            Explore the Archive
+        </a>
+    </div>
+</section>
+
+<!-- HISTORY SECTION -->
+<section class="container my-5 py-5">
+    <div class="row align-items-center">
+        <div class="col-lg-6">
+            <h2>History of Bangladesh</h2>
+            <p class="lead">
+                The Liberation War is a non-profit initiative aimed at preserving
+                the history of the 1971 Bangladesh Liberation War for future generations.
+            </p>
+            <p>
+                We collect, catalog, and display historical documents, personal interviews,
+                and rare photographs related to the war.
+            </p>
+            <a href="document.html" class="btn btn-custom-green">See more</a>
+        </div>
+        <div class="col-lg-6">
+            <img src="https://cdn.wionews.com/sites/default/files/2018/09/11/35814-mukti%25252520bahini-20171215090751.jpg"
+                 class="img-fluid rounded shadow-sm">
+        </div>
+    </div>
+</section>
+
+<!-- FEATURED -->
+<section id="featured" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5">Featured Collections</h2>
+
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf06j08Dwgyue087QgUs-gDHOjgX9hKd38eg&s"
+                         class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Featured Document</h5>
+                        <p class="card-text">
+                            Explore the historical declarations and official correspondence.
+                        </p>
+                        <a href="document.html" class="btn btn-outline-success">View Documents</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 shadow-sm border-0 text-center">
+                    <div class="ratio ratio-16x9 px-3 pt-3">
+                        <iframe src="https://www.youtube.com/embed/HtewgndJ0eA" allowfullscreen></iframe>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Featured Interview</h5>
+                        <p class="card-text">
+                            Listen to firsthand accounts of freedom fighters.
+                        </p>
+                        <a href="interview.html" class="btn btn-outline-success">Hear the Stories</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw-4-Wtq37hzgpe2-ehZscF2yaIwbB7sSUVg&s"
+                         class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Featured Photograph</h5>
+                        <p class="card-text">
+                            See defining moments through rare photographs.
+                        </p>
+                        <a href="gallery.html" class="btn btn-outline-success">Browse Gallery</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+
+<footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container">
+        <div class="row">
+
+            <!-- About -->
+            <div class="col-md-4 mb-3">
+                <h5 class="text-uppercase">Contact Us</h5>
+                <p class="small">
+                    We preserve history and share real stories through interviews,
+                    archives, and documentaries.
+                </p>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-md-4 mb-3">
+                <h5 class="text-uppercase">Contact</h5>
+                <p class="small mb-1"> Dhaka, Bangladesh</p>
+                <p class="small mb-1"> +880 1986689041</p>
+                <p class="small"> ibnulsheik8@gmail.com</p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-md-4 mb-3">
+                <h5 class="text-uppercase">Quick Links</h5>
+                <ul class="list-unstyled small">
+                    <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                    <li><a href="interview.html" class="text-white text-decoration-none">Interviews</a></li>
+                    <li><a href="gallery.html" class="text-white text-decoration-none">Gallery</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <hr class="border-secondary">
+
+        <div class="text-center small">
+            © 2026 Liberation war | All Rights Reserved
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

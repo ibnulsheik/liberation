@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liberation War Archive</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css">
+
+    <style>
+    .navbar .nav-link.active {
+    color: #004a37 !important;
+    font-weight: 600;}
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .doc-img {
+            height: 230px;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .doc-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .doc-img:hover img {
+            transform: scale(1.1) translateY(-8px);
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+ <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand lwa-brand" href="index.html">
+                <span class="lwa-brand-red">Liberation War</span>
+                <span class="lwa-brand-green">Archive</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="document.html">Document</a></li>
+                    <li class="nav-item"><a class="nav-link" href="interview.html">Interviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Photographs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<!-- DOCUMENT SECTION -->
+<div class="container my-5">
+
+    <h3 class="text-center mb-4">Document Archive</h3>
+
+    <!-- FILTERS -->
+    <div class="row mb-4">
+        <div class="col-md-4">
+            <select class="form-select filter" data-filter="type">
+                <option value="all">All Types</option>
+                <option value="declaration">Declaration</option>
+                <option value="treaty">Treaty</option>
+                <option value="letter">Letter</option>
+            </select>
+        </div>
+        <div class="col-md-4">
+            <select class="form-select filter" data-filter="year">
+                <option value="all">All Years</option>
+                <option value="1971">1971</option>
+                <option value="1970">1970</option>
+            </select>
+        </div>
+        <div class="col-md-4">
+            <select class="form-select filter" data-filter="relevance">
+                <option value="all">All Relevance</option>
+                <option value="high">High</option>
+                <option value="medium">Medium</option>
+            </select>
+        </div>
+    </div>
+
+    <!-- DOCUMENT CARDS -->
+    <div class="row g-4" id="docContainer">
+
+        <!-- DECLARATION 1 -->
+        <div class="col-md-4 doc-item"
+             data-type="declaration"
+             data-year="1971"
+             data-relevance="high"
+             data-title="Declaration 1"
+             data-description="Official declaration of Bangladesh Liberation War by Bangabandhu Sheikh Mujibur Rahman."
+             data-date="26 March 1971"
+             data-source="ALBD Archive">
+            <div class="card shadow-sm">
+                <div class="doc-img" data-bs-toggle="modal" data-bs-target="#docModal">
+                    <img src="https://albd.org/media/filer_public/6a/6b/6a6bacb9-1ee5-4997-99e7-9f90025f4f10/26-march-2-en.jpg">
+                </div>
+                <div class="card-body text-center">
+                    <h6>Declaration of independence</h6>
+                    <small>1971 | High</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- DECLARATION 2 -->
+        <div class="col-md-4 doc-item"
+             data-type="declaration"
+             data-year="1970"
+             data-relevance="medium"
+             data-title="Declaration 2"
+             data-description="Political declaration leading to the independence movement."
+             data-date="1970"
+             data-source="Liberation War Museum">
+            <div class="card shadow-sm">
+                <div class="doc-img" data-bs-toggle="modal" data-bs-target="#docModal">
+                    <img src="https://www.liberationwarmuseumbd.org/public/images/207668.jpg">
+                </div>
+                <div class="card-body text-center">
+                    <h6>Oppression left no room for silence</h6>
+                    <small>1970 | Medium</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- DECLARATION 3 -->
+        <div class="col-md-4 doc-item"
+             data-type="declaration"
+             data-year="1971"
+             data-relevance="medium"
+             data-title="Declaration 3"
+             data-description="Refugees on the border begging to return to homes."
+             data-date="14 July 1971"
+             data-source="Alamy Archive">
+            <div class="card shadow-sm">
+                <div class="doc-img" data-bs-toggle="modal" data-bs-target="#docModal">
+                    <img src="https://c8.alamy.com/comp/2F59RJX/1971-07-14-please-let-us-go-home-again!-refugees-on-the-border-with-east-pakistan-are-begging-a-west-pakistani-major-to-let-them-return-to-their-homes-again-photo-leif-engberg-dn-tt-code-15-2F59RJX.jpg">
+                </div>
+                <div class="card-body text-center">
+                    <h6>Even the powerless dared to resist</h6>
+                    <small>1971 | Medium</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- TREATY 1 -->
+        <div class="col-md-4 doc-item"
+             data-type="treaty"
+             data-year="1970"
+             data-relevance="high"
+             data-title="Treaty 1"
+             data-description="Signed to end Indo-Pakistani War 1971."
+             data-date="1970"
+             data-source="Britannica Archive">
+            <div class="card shadow-sm">
+                <div class="doc-img" data-bs-toggle="modal" data-bs-target="#docModal">
+                    <img src="https://cdn.britannica.com/46/272246-050-FFB13F7C/general-jagjit-singh-aurora-general-amir-abdullah-khan-niazi-sign-papers-to-end-indo-pakistani-war-1971.jpg">
+                </div>
+                <div class="card-body text-center">
+                    <h6>Freedom was demanded, not negotiated </h6>
+                    <small>1970 | High</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- TREATY 2 -->
+        <div class="col-md-4 doc-item"
+             data-type="treaty"
+             data-year="1971"
+             data-relevance="medium"
+             data-title="Treaty 2"
+             data-description="A medium relevance treaty during the war."
+             data-date="1971"
+             data-source="Google Images">
+            <div class="card shadow-sm">
+                <div class="doc-img" data-bs-toggle="modal" data-bs-target="#docModal">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5946oWq8e5hBQyVW6m1e0GgHqJHgNhAgy8A&s">
+                </div>
+                <div class="card-body text-center">
+                    <h6>Behind treaties, the struggle continued</h6>
+                    <small>1971 | Medium</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- TREATY 3 -->
+        <div class="col-md-4 doc-item"
+             data-type="treaty"
+             data-year="1971"
+             data-relevance="high"
+             data-title="Treaty 3"
+             data-description="High relevance treaty during the Bangladesh Liberation War."
+             data-date="1971"
+             data-source="Google Images">
+            <div class="card shadow-sm">
+                <div class="doc-img" data-bs-toggle="modal" data-bs-target="#docModal">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ80WjNzdrTj51ad_F1-2DZCSvFL9GrdZoghw&s">
+                </div>
+                <div class="card-body text-center">
+                    <h6>Youth carried the weight of resistance</h6>
+                    <small>1971 | High</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- LETTER 1 -->
+        <div class="col-md-4 doc-item"
+             data-type="letter"
+             data-year="1970"
+             data-relevance="medium"
+             data-title="Letter 1"
+             data-description="Letter from 1970 related to the liberation war."
+             data-date="1970"
+             data-source="LiberationWar.org">
+            <div class="card shadow-sm">
+                <div class="doc-img" data-bs-toggle="modal" data-bs-target="#docModal">
+                    <img src="https://liberationwar.org/wp-content/uploads/2021/03/IMG-20210322-WA0015.jpg">
+                </div>
+                <div class="card-body text-center">
+                    <h6>Displacement became the road to freedom</h6>
+                    <small>1970 | Medium</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- LETTER 2 -->
+        <div class="col-md-4 doc-item"
+             data-type="letter"
+             data-year="1971"
+             data-relevance="high"
+             data-title="Letter 2"
+             data-description="Important letter of 1971 from a freedom fighter."
+             data-date="1971"
+             data-source="Semantic Scholar">
+            <div class="card shadow-sm">
+                <div class="doc-img" data-bs-toggle="modal" data-bs-target="#docModal">
+                    <img src="https://figures.semanticscholar.org/ddf2f8c86a9cc87e48297cb96b1295b3f73ba4c2/2-Figure1-1.png">
+                </div>
+                <div class="card-body text-center">
+                    <h6>Protest was written even in letters</h6>
+                    <small>1971 | High</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- LETTER 3 -->
+        <div class="col-md-4 doc-item"
+             data-type="letter"
+             data-year="1971"
+             data-relevance="medium"
+             data-title="Letter 3"
+             data-description="Another medium relevance letter from 1971."
+             data-date="1971"
+             data-source="Google Images">
+            <div class="card shadow-sm">
+                <div class="doc-img" data-bs-toggle="modal" data-bs-target="#docModal">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6_WCYg4aN7LoKu5ZiE0dGDSi4P2NE3Iu9Lw&s">
+                </div>
+                <div class="card-body text-center">
+                    <h6>Human dignity was the final declaration</h6>
+                    <small>1971 | Medium</small>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- MODAL -->
+
+
+<div class="modal fade" id="docModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalTitle">Document Details</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p id="modalDescription"></p>
+                <p><strong>Publication Date:</strong> <span id="modalDate"></span></p>
+                <p><strong>Source:</strong> <span id="modalSource"></span></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+    const filters = document.querySelectorAll('.filter');
+    const items = document.querySelectorAll('.doc-item');
+
+    filters.forEach(filter => {
+        filter.addEventListener('change', () => {
+            const type = document.querySelector('[data-filter="type"]').value;
+            const year = document.querySelector('[data-filter="year"]').value;
+            const relevance = document.querySelector('[data-filter="relevance"]').value;
+
+            items.forEach(item => {
+                const match =
+                    (type === 'all' || item.dataset.type === type) &&
+                    (year === 'all' || item.dataset.year === year) &&
+                    (relevance === 'all' || item.dataset.relevance === relevance);
+
+                item.style.display = match ? 'block' : 'none';
+            });
+        });
+    });
+
+    const modal = document.getElementById('docModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDescription = document.getElementById('modalDescription');
+    const modalDate = document.getElementById('modalDate');
+    const modalSource = document.getElementById('modalSource');
+
+    items.forEach(item => {
+        item.querySelector('.doc-img').addEventListener('click', () => {
+            modalTitle.innerText = item.dataset.title;
+            modalDescription.innerText = item.dataset.description;
+            modalDate.innerText = item.dataset.date;
+            modalSource.innerText = item.dataset.source;
+        });
+    });
+</script>
+
+<!-- footer -->
+ <footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container">
+        <div class="row">
+
+            <!-- About -->
+            <div class="col-md-4 mb-3">
+                <h5 class="text-uppercase">Contact Us</h5>
+                <p class="small">
+                    We preserve history and share real stories through interviews,
+                    archives, and documentaries . 
+                </p>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-md-4 mb-3">
+                <h5 class="text-uppercase">Contact</h5>
+                <p class="small mb-1"> Dhaka, Bangladesh</p>
+                <p class="small mb-1"> +880 1986689041</p>
+                <p class="small"> ibnulsheik8@gmail.com </p>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <h5 class="text-uppercase">Quick Links</h5>
+                <ul class="list-unstyled small">
+                    <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="document.html">Document</a></li>
+                    <li><a href="interview.html" class="text-white text-decoration-none">Interviews</a></li>
+                    <li><a href="gallery.html" class="text-white text-decoration-none">Gallery</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr class="border-secondary">
+         <div class="text-center small">
+            © 2026 Liberation war | All Rights Reserved. 
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
